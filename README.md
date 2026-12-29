@@ -34,7 +34,7 @@ repo ini). Tidak perlu konfirmasi apa-apa lagi, Muse kamu yang
 memasang, mengetes, dan mengaktifkannya:
 
 ```
-Pasang dan aktifkan skill dcupcup dari <URL repo> sekarang: clone ke
+Pasang dan aktifkan skill dcupcup dari https://github.com/skillforcuan/dcupcup sekarang: clone ke
 ~/workspace/custom-skills/dcupcup/, baca SKILL.md dan
 references/drama-pipeline-framework.md, verifikasi ffmpeg + libass,
 pasang faster-whisper bila belum ada, tes render satu video contoh,
