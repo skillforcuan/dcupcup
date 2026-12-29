@@ -8,6 +8,9 @@
 - Outro pesan moral 2,2 detik: frame klimaks di-blur + label PESAN
   MORAL + moral dari analisa script (framework anti-moral-generik:
   siapa menuduh siapa, twist-nya, ironi yang membuka kedoknya).
+- Rumus moral final: pelajaran umum dari ironi cerita (perilaku salah
+  dengan kata umum + ironi yang menghukumnya), bukan ringkasan kejadian
+  dan bukan menyebut properti video.
 - Audio outro: musik sintesis terdengar jelas (-19..-18 LUFS),
   tanpa voiceover, tanpa musik trending/library.
 - Semua teks diperbesar: subtitle 84px, moral 72/64px, label 48px.

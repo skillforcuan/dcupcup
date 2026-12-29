@@ -91,7 +91,10 @@ First transcribe and actually understand the script, then map it:
 1. Who accuses/judges whom, of what exactly?
 2. What is the twist/reveal — who actually did the thing, and why?
 3. Who is embarrassed/exposed at the end, and by what irony?
-4. The moral must mirror THAT irony specifically, not a general virtue.
+4. The moral must mirror THAT irony specifically, not a general virtue,
+   and never read as a plot summary. Shape: name the wrong behaviour,
+   then the irony that punishes it ("Jangan nilai orang dari pakaiannya,
+   yang kamu usir bisa jadi yang kamu tunggu.").
 Example (Paket Raksasa, 2026-12-28): neighbour accuses the young woman of
 buying a huge package on debt and threatens to post it in the RT group;
 twist — the package is the neighbour's own, she borrowed the young
