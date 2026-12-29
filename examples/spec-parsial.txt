@@ -1,0 +1,20 @@
+Contoh 1 — rename + hook saja (paling sering dipakai):
+Walking Through a Village Rainstorm | Heavy Rain on Tin Roofs, No Music
+===
+Still awake? Walk home through this storm.
+
+Contoh 2 — hook saja (file direname dari hook):
+they know the way home
+
+Contoh 3 — hook + watermark:
+walking home together through this
+===
+@yourusername
+
+Contoh 4 — bentuk label, sebagian saja:
+hook: almost home, little ones
+watermark: @yourusername
+
+Contoh 5 — subtitle saja:
+subtitle: baris pertama dialog
+baris kedua dialog
