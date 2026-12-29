@@ -29,8 +29,7 @@ pengingat disclosure. Jangan pernah memalsukan metadata kamera.
 
 ## Cara pasang di akun Muse kamu — cukup 1 pesan
 
-Kirim **satu pesan ini** ke Muse kamu (ganti `<URL repo>` dengan URL
-repo ini). Tidak perlu konfirmasi apa-apa lagi, Muse kamu yang
+Kirim **satu pesan ini** ke Muse kamu. Tidak perlu konfirmasi apa-apa lagi, Muse kamu yang
 memasang, mengetes, dan mengaktifkannya:
 
 ```
